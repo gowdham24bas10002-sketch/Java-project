@@ -60,34 +60,7 @@ The following features can be added to improve the project:
 
 ---
 
-## License
-This project is licensed under the [GNU GENERAL PUBLIC LICENSE](LICENSE).
 
----
 
-## Contributing
-Contributions are welcome! If you’d like to improve this project:
-1. Fork the repository.
-2. Create a new branch:
-   ```bash
-   git checkout -b feature/YourFeature
-   ```
-3. Commit your changes:
-   ```bash
-   git commit -m "Add YourFeature"
-   ```
-4. Push to the branch:
-   ```bash
-   git push origin feature/YourFeature
-   ```
-5. Open a pull request.
 
----
 
-## Author
-[Stephen Ombuya](https://github.com/stephenombuya)
-
----
-
-## Acknowledgments
-Special thanks to anyone who provided guidance or resources for this project.
